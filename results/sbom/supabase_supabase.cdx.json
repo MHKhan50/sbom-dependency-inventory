@@ -1,0 +1,407 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "supabase/supabase",
+   "version": "9140cc7"
+  },
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "sbominv",
+     "version": "0.1.0"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "@aws-sdk/client-secrets-manager",
+   "purl": "pkg:npm/%40aws-sdk/client-secrets-manager",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "^3.1041.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/node",
+   "purl": "pkg:npm/%40types/node",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "cn",
+   "purl": "pkg:npm/cn",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "eslint",
+   "purl": "pkg:npm/eslint",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "^9.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "jsdom",
+   "purl": "pkg:npm/jsdom",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "^28.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "knip",
+   "purl": "pkg:npm/knip@6.32.3",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "6.32.3"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "oxfmt",
+   "purl": "pkg:npm/oxfmt",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "rimraf",
+   "purl": "pkg:npm/rimraf",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "^6.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "supabase",
+   "purl": "pkg:npm/supabase",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "^2.114.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "supports-color",
+   "purl": "pkg:npm/supports-color",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "^8.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tailwindcss",
+   "purl": "pkg:npm/tailwindcss",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tsx",
+   "purl": "pkg:npm/tsx",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "turbo",
+   "purl": "pkg:npm/turbo@2.11.10",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "2.11.10"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@typescript/native",
+   "purl": "pkg:npm/%40typescript/native",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "typescript",
+   "purl": "pkg:npm/typescript",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "zod",
+   "purl": "pkg:npm/zod",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "catalog:"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "reference"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "package.json"
+    }
+   ]
+  }
+ ]
+}

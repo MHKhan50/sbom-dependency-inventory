@@ -1,0 +1,3671 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "apache/airflow",
+   "version": "a19de9a"
+  },
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "sbominv",
+     "version": "0.1.0"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "apache-airflow-task-sdk",
+   "purl": "pkg:pypi/apache-airflow-task-sdk",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "<1.6.0,>=1.5.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-core",
+   "purl": "pkg:pypi/apache-airflow-core@3.5.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==3.5.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-core",
+   "purl": "pkg:pypi/apache-airflow-core",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-task-sdk",
+   "purl": "pkg:pypi/apache-airflow-task-sdk",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-airbyte",
+   "purl": "pkg:pypi/apache-airflow-providers-airbyte",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-akeyless",
+   "purl": "pkg:pypi/apache-airflow-providers-akeyless",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-alibaba",
+   "purl": "pkg:pypi/apache-airflow-providers-alibaba",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-amazon",
+   "purl": "pkg:pypi/apache-airflow-providers-amazon",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=9.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-anthropic",
+   "purl": "pkg:pypi/apache-airflow-providers-anthropic",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-arrow",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-arrow",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-beam",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-beam",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.8.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-cassandra",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-cassandra",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-drill",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-drill",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.8.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-druid",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-druid",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.12.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-flink",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-flink",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.6.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-hdfs",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-hdfs",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.6.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-hive",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-hive",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=8.2.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-iceberg",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-iceberg",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.2.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-impala",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-impala",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.5.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-kafka",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-kafka",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.6.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-kylin",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-kylin",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-livy",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-livy",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.9.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-pig",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-pig",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.6.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-pinot",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-pinot",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.5.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-polaris",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-polaris",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-spark",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-spark",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.11.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-tinkerpop",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-tinkerpop",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apprise",
+   "purl": "pkg:pypi/apache-airflow-providers-apprise",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.4.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-arangodb",
+   "purl": "pkg:pypi/apache-airflow-providers-arangodb",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-asana",
+   "purl": "pkg:pypi/apache-airflow-providers-asana",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-atlassian-jira",
+   "purl": "pkg:pypi/apache-airflow-providers-atlassian-jira",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.7.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-celery",
+   "purl": "pkg:pypi/apache-airflow-providers-celery",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.8.3"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-clickhousedb",
+   "purl": "pkg:pypi/apache-airflow-providers-clickhousedb",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-cloudant",
+   "purl": "pkg:pypi/apache-airflow-providers-cloudant",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.0.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-cncf-kubernetes",
+   "purl": "pkg:pypi/apache-airflow-providers-cncf-kubernetes",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=9.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-cohere",
+   "purl": "pkg:pypi/apache-airflow-providers-cohere",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.4.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-common-ai",
+   "purl": "pkg:pypi/apache-airflow-providers-common-ai",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-common-compat",
+   "purl": "pkg:pypi/apache-airflow-providers-common-compat",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.2.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-common-io",
+   "purl": "pkg:pypi/apache-airflow-providers-common-io",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.4.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-common-messaging",
+   "purl": "pkg:pypi/apache-airflow-providers-common-messaging",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-common-sql",
+   "purl": "pkg:pypi/apache-airflow-providers-common-sql",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.18.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-databricks",
+   "purl": "pkg:pypi/apache-airflow-providers-databricks",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=6.11.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-datadog",
+   "purl": "pkg:pypi/apache-airflow-providers-datadog",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-dbt-cloud",
+   "purl": "pkg:pypi/apache-airflow-providers-dbt-cloud",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.11.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-dingding",
+   "purl": "pkg:pypi/apache-airflow-providers-dingding",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-discord",
+   "purl": "pkg:pypi/apache-airflow-providers-discord",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.9.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-docker",
+   "purl": "pkg:pypi/apache-airflow-providers-docker",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.14.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-duckdb",
+   "purl": "pkg:pypi/apache-airflow-providers-duckdb",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.2.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-edge3",
+   "purl": "pkg:pypi/apache-airflow-providers-edge3",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-elasticsearch",
+   "purl": "pkg:pypi/apache-airflow-providers-elasticsearch",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=6.6.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-exasol",
+   "purl": "pkg:pypi/apache-airflow-providers-exasol",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.6.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-fab",
+   "purl": "pkg:pypi/apache-airflow-providers-fab",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.10.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-facebook",
+   "purl": "pkg:pypi/apache-airflow-providers-facebook",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-ftp",
+   "purl": "pkg:pypi/apache-airflow-providers-ftp",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.12.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-git",
+   "purl": "pkg:pypi/apache-airflow-providers-git",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.0.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-github",
+   "purl": "pkg:pypi/apache-airflow-providers-github",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-google",
+   "purl": "pkg:pypi/apache-airflow-providers-google",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=10.24.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-grpc",
+   "purl": "pkg:pypi/apache-airflow-providers-grpc",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-hashicorp",
+   "purl": "pkg:pypi/apache-airflow-providers-hashicorp",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-http",
+   "purl": "pkg:pypi/apache-airflow-providers-http",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.13.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-huggingface",
+   "purl": "pkg:pypi/apache-airflow-providers-huggingface",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-ibm-db2",
+   "purl": "pkg:pypi/apache-airflow-providers-ibm-db2",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-ibm-mq",
+   "purl": "pkg:pypi/apache-airflow-providers-ibm-mq",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-imap",
+   "purl": "pkg:pypi/apache-airflow-providers-imap",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-influxdb",
+   "purl": "pkg:pypi/apache-airflow-providers-influxdb",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-informatica",
+   "purl": "pkg:pypi/apache-airflow-providers-informatica",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-jdbc",
+   "purl": "pkg:pypi/apache-airflow-providers-jdbc",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.5.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-jenkins",
+   "purl": "pkg:pypi/apache-airflow-providers-jenkins",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-keycloak",
+   "purl": "pkg:pypi/apache-airflow-providers-keycloak",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.0.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-microsoft-azure",
+   "purl": "pkg:pypi/apache-airflow-providers-microsoft-azure",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=10.5.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-microsoft-mssql",
+   "purl": "pkg:pypi/apache-airflow-providers-microsoft-mssql",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.9.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-microsoft-psrp",
+   "purl": "pkg:pypi/apache-airflow-providers-microsoft-psrp",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-microsoft-winrm",
+   "purl": "pkg:pypi/apache-airflow-providers-microsoft-winrm",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.6.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-modal",
+   "purl": "pkg:pypi/apache-airflow-providers-modal",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-mongo",
+   "purl": "pkg:pypi/apache-airflow-providers-mongo",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.2.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-mysql",
+   "purl": "pkg:pypi/apache-airflow-providers-mysql",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.7.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-neo4j",
+   "purl": "pkg:pypi/apache-airflow-providers-neo4j",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-odbc",
+   "purl": "pkg:pypi/apache-airflow-providers-odbc",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-openai",
+   "purl": "pkg:pypi/apache-airflow-providers-openai",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.5.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-openfaas",
+   "purl": "pkg:pypi/apache-airflow-providers-openfaas",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-openlineage",
+   "purl": "pkg:pypi/apache-airflow-providers-openlineage",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.3.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-opensearch",
+   "purl": "pkg:pypi/apache-airflow-providers-opensearch",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.9.3"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-opsgenie",
+   "purl": "pkg:pypi/apache-airflow-providers-opsgenie",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-oracle",
+   "purl": "pkg:pypi/apache-airflow-providers-oracle",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.12.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-pagerduty",
+   "purl": "pkg:pypi/apache-airflow-providers-pagerduty",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.8.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-papermill",
+   "purl": "pkg:pypi/apache-airflow-providers-papermill",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.8.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-pgvector",
+   "purl": "pkg:pypi/apache-airflow-providers-pgvector",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.4.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-pinecone",
+   "purl": "pkg:pypi/apache-airflow-providers-pinecone",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.1.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-postgres",
+   "purl": "pkg:pypi/apache-airflow-providers-postgres",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.13.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-presto",
+   "purl": "pkg:pypi/apache-airflow-providers-presto",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-qdrant",
+   "purl": "pkg:pypi/apache-airflow-providers-qdrant",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.3.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-redis",
+   "purl": "pkg:pypi/apache-airflow-providers-redis",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-salesforce",
+   "purl": "pkg:pypi/apache-airflow-providers-salesforce",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.9.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-samba",
+   "purl": "pkg:pypi/apache-airflow-providers-samba",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.9.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-segment",
+   "purl": "pkg:pypi/apache-airflow-providers-segment",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-sendgrid",
+   "purl": "pkg:pypi/apache-airflow-providers-sendgrid",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-sftp",
+   "purl": "pkg:pypi/apache-airflow-providers-sftp",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-singularity",
+   "purl": "pkg:pypi/apache-airflow-providers-singularity",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-slack",
+   "purl": "pkg:pypi/apache-airflow-providers-slack",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=8.9.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-smtp",
+   "purl": "pkg:pypi/apache-airflow-providers-smtp",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.8.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-snowflake",
+   "purl": "pkg:pypi/apache-airflow-providers-snowflake",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-sqlite",
+   "purl": "pkg:pypi/apache-airflow-providers-sqlite",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.9.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-ssh",
+   "purl": "pkg:pypi/apache-airflow-providers-ssh",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.14.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-standard",
+   "purl": "pkg:pypi/apache-airflow-providers-standard",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.0.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-tableau",
+   "purl": "pkg:pypi/apache-airflow-providers-tableau",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-telegram",
+   "purl": "pkg:pypi/apache-airflow-providers-telegram",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-teradata",
+   "purl": "pkg:pypi/apache-airflow-providers-teradata",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.6.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-trino",
+   "purl": "pkg:pypi/apache-airflow-providers-trino",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.8.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-vertica",
+   "purl": "pkg:pypi/apache-airflow-providers-vertica",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.9.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-vespa",
+   "purl": "pkg:pypi/apache-airflow-providers-vespa",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-weaviate",
+   "purl": "pkg:pypi/apache-airflow-providers-weaviate",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-yandex",
+   "purl": "pkg:pypi/apache-airflow-providers-yandex",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-ydb",
+   "purl": "pkg:pypi/apache-airflow-providers-ydb",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.4.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-zendesk",
+   "purl": "pkg:pypi/apache-airflow-providers-zendesk",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.9.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow",
+   "purl": "pkg:pypi/apache-airflow",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-amazon",
+   "purl": "pkg:pypi/apache-airflow-providers-amazon",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=9.6.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "atlasclient",
+   "purl": "pkg:pypi/atlasclient",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.1.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-apache-hdfs",
+   "purl": "pkg:pypi/apache-airflow-providers-apache-hdfs",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-amazon",
+   "purl": "pkg:pypi/apache-airflow-providers-amazon",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "cloudpickle",
+   "purl": "pkg:pypi/cloudpickle",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.2.1,<3.1.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "python-ldap",
+   "purl": "pkg:pypi/python-ldap",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.4.4"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-providers-common-sql",
+   "purl": "pkg:pypi/apache-airflow-providers-common-sql",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "amqp",
+   "purl": "pkg:pypi/amqp",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.2.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "sentry-sdk",
+   "purl": "pkg:pypi/sentry-sdk",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.30.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "uv",
+   "purl": "pkg:pypi/uv",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.13.7"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "optional"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow",
+   "purl": "pkg:pypi/apache-airflow",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-breeze",
+   "purl": "pkg:pypi/apache-airflow-breeze",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-dev",
+   "purl": "pkg:pypi/apache-airflow-dev",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-scripts",
+   "purl": "pkg:pypi/apache-airflow-scripts",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-devel-common",
+   "purl": "pkg:pypi/apache-airflow-devel-common",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-docker-tests",
+   "purl": "pkg:pypi/apache-airflow-docker-tests",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-task-sdk-integration-tests",
+   "purl": "pkg:pypi/apache-airflow-task-sdk-integration-tests",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-helm-chart",
+   "purl": "pkg:pypi/apache-airflow-helm-chart",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-kubernetes-tests",
+   "purl": "pkg:pypi/apache-airflow-kubernetes-tests",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-task-sdk",
+   "purl": "pkg:pypi/apache-airflow-task-sdk",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-ctl",
+   "purl": "pkg:pypi/apache-airflow-ctl",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-ctl-tests",
+   "purl": "pkg:pypi/apache-airflow-ctl-tests",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-configuration",
+   "purl": "pkg:pypi/apache-airflow-shared-configuration",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-dagnode",
+   "purl": "pkg:pypi/apache-airflow-shared-dagnode",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-listeners",
+   "purl": "pkg:pypi/apache-airflow-shared-listeners",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-logging",
+   "purl": "pkg:pypi/apache-airflow-shared-logging",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-module-loading",
+   "purl": "pkg:pypi/apache-airflow-shared-module-loading",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-observability",
+   "purl": "pkg:pypi/apache-airflow-shared-observability",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-plugins-manager",
+   "purl": "pkg:pypi/apache-airflow-shared-plugins-manager",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-providers-discovery",
+   "purl": "pkg:pypi/apache-airflow-shared-providers-discovery",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-secrets-backend",
+   "purl": "pkg:pypi/apache-airflow-shared-secrets-backend",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-secrets-masker",
+   "purl": "pkg:pypi/apache-airflow-shared-secrets-masker",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-serialization",
+   "purl": "pkg:pypi/apache-airflow-shared-serialization",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-state",
+   "purl": "pkg:pypi/apache-airflow-shared-state",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-template-rendering",
+   "purl": "pkg:pypi/apache-airflow-shared-template-rendering",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "apache-airflow-shared-timezones",
+   "purl": "pkg:pypi/apache-airflow-shared-timezones",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "plyvel",
+   "purl": "pkg:pypi/plyvel",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.5.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  }
+ ]
+}

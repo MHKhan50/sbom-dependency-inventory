@@ -1,0 +1,405 @@
+{
+ "projects": [
+  {
+   "project": "pallets/flask",
+   "ecosystem": "python",
+   "revision": "49943b5",
+   "declared": 30,
+   "floor": 7,
+   "open": 22,
+   "bounded": 1
+  },
+  {
+   "project": "django/django",
+   "ecosystem": "python",
+   "revision": "6627fe5",
+   "declared": 5,
+   "floor": 4,
+   "open": 1
+  },
+  {
+   "project": "fastapi/fastapi",
+   "ecosystem": "python",
+   "revision": "0124309",
+   "declared": 97,
+   "floor": 78,
+   "bounded": 19
+  },
+  {
+   "project": "scikit-learn/scikit-learn",
+   "ecosystem": "python",
+   "revision": "6e8a62e",
+   "declared": 5,
+   "floor": 5
+  },
+  {
+   "project": "pandas-dev/pandas",
+   "ecosystem": "python",
+   "revision": "1d84141",
+   "declared": 132,
+   "floor": 86,
+   "open": 40,
+   "bounded": 4,
+   "exact": 2
+  },
+  {
+   "project": "huggingface/transformers",
+   "ecosystem": "python",
+   "revision": "fbdb715",
+   "declared": 0
+  },
+  {
+   "project": "langchain-ai/langchain",
+   "ecosystem": "python",
+   "revision": "9275521",
+   "declared": 0
+  },
+  {
+   "project": "apache/airflow",
+   "ecosystem": "python",
+   "revision": "a19de9a",
+   "declared": 277,
+   "bounded": 2,
+   "exact": 1,
+   "open": 44,
+   "floor": 230
+  },
+  {
+   "project": "celery/celery",
+   "ecosystem": "python",
+   "revision": "e9239d3",
+   "declared": 46,
+   "bounded": 4,
+   "floor": 20,
+   "open": 1,
+   "exact": 21
+  },
+  {
+   "project": "psf/black",
+   "ecosystem": "python",
+   "revision": "ffc2ab3",
+   "declared": 36,
+   "floor": 20,
+   "bounded": 1,
+   "exact": 8,
+   "open": 6,
+   "reference": 1
+  },
+  {
+   "project": "encode/httpx",
+   "ecosystem": "python",
+   "revision": "e347fb5",
+   "declared": 27,
+   "open": 5,
+   "bounded": 6,
+   "floor": 1,
+   "exact": 15
+  },
+  {
+   "project": "pydantic/pydantic",
+   "ecosystem": "python",
+   "revision": "10737ee",
+   "declared": 53,
+   "floor": 10,
+   "exact": 1,
+   "open": 42
+  },
+  {
+   "project": "matplotlib/matplotlib",
+   "ecosystem": "python",
+   "revision": "9d3e06e",
+   "declared": 64,
+   "floor": 31,
+   "bounded": 3,
+   "open": 30
+  },
+  {
+   "project": "scrapy/scrapy",
+   "ecosystem": "python",
+   "revision": "d890731",
+   "declared": 49,
+   "floor": 39,
+   "open": 10
+  },
+  {
+   "project": "streamlit/streamlit",
+   "ecosystem": "python",
+   "revision": "641129d",
+   "declared": 56,
+   "open": 49,
+   "exact": 4,
+   "bounded": 3
+  },
+  {
+   "project": "psf/requests",
+   "ecosystem": "python",
+   "revision": "76dfda3",
+   "declared": 25,
+   "bounded": 7,
+   "floor": 3,
+   "open": 13,
+   "exact": 2
+  },
+  {
+   "project": "home-assistant/core",
+   "ecosystem": "python",
+   "revision": "0e38669",
+   "declared": 1359,
+   "exact": 1351,
+   "floor": 6,
+   "bounded": 2
+  },
+  {
+   "project": "ansible/ansible",
+   "ecosystem": "python",
+   "revision": "439ded1",
+   "declared": 5,
+   "floor": 2,
+   "open": 2,
+   "bounded": 1
+  },
+  {
+   "project": "python-poetry/poetry",
+   "ecosystem": "python",
+   "revision": "3cc663a",
+   "declared": 34,
+   "exact": 1,
+   "bounded": 17,
+   "floor": 16
+  },
+  {
+   "project": "sqlalchemy/sqlalchemy",
+   "ecosystem": "python",
+   "revision": "95f2666",
+   "declared": 71,
+   "floor": 20,
+   "open": 45,
+   "bounded": 4,
+   "exact": 2
+  },
+  {
+   "project": "facebook/react",
+   "ecosystem": "npm",
+   "revision": "1b7f0e2",
+   "declared": 112,
+   "bounded": 108,
+   "exact": 2,
+   "reference": 2
+  },
+  {
+   "project": "vuejs/core",
+   "ecosystem": "npm",
+   "revision": "f9f13b1",
+   "declared": 51,
+   "reference": 4,
+   "bounded": 43,
+   "exact": 4
+  },
+  {
+   "project": "expressjs/express",
+   "ecosystem": "npm",
+   "revision": "43fca52",
+   "declared": 44,
+   "bounded": 36,
+   "exact": 8
+  },
+  {
+   "project": "vercel/next.js",
+   "ecosystem": "npm",
+   "revision": "57aa387f",
+   "declared": 204,
+   "exact": 170,
+   "bounded": 7,
+   "reference": 27
+  },
+  {
+   "project": "nestjs/nest",
+   "ecosystem": "npm",
+   "revision": "83d65dc",
+   "declared": 96,
+   "exact": 94,
+   "bounded": 2
+  },
+  {
+   "project": "sveltejs/svelte",
+   "ecosystem": "npm",
+   "revision": "fde8db7",
+   "declared": 18,
+   "exact": 2,
+   "bounded": 15,
+   "reference": 1
+  },
+  {
+   "project": "vitejs/vite",
+   "ecosystem": "npm",
+   "revision": "c126c33",
+   "declared": 27,
+   "bounded": 25,
+   "exact": 1,
+   "reference": 1
+  },
+  {
+   "project": "axios/axios",
+   "ecosystem": "npm",
+   "revision": "1ac7a18",
+   "declared": 41,
+   "bounded": 41
+  },
+  {
+   "project": "webpack/webpack",
+   "ecosystem": "npm",
+   "revision": "583696e2",
+   "declared": 122,
+   "bounded": 119,
+   "exact": 2,
+   "reference": 1
+  },
+  {
+   "project": "microsoft/TypeScript",
+   "ecosystem": "npm",
+   "revision": "7141cc0",
+   "declared": 22,
+   "bounded": 21,
+   "reference": 1
+  },
+  {
+   "project": "eslint/eslint",
+   "ecosystem": "npm",
+   "revision": "8f5174c",
+   "declared": 87,
+   "bounded": 83,
+   "reference": 2,
+   "exact": 1,
+   "open": 1
+  },
+  {
+   "project": "prettier/prettier",
+   "ecosystem": "npm",
+   "revision": "4ee3d36",
+   "declared": 147,
+   "exact": 147
+  },
+  {
+   "project": "mui/material-ui",
+   "ecosystem": "npm",
+   "revision": "eb5ec30",
+   "declared": 68,
+   "bounded": 8,
+   "exact": 53,
+   "reference": 7
+  },
+  {
+   "project": "angular/angular",
+   "ecosystem": "npm",
+   "revision": "6d706a2",
+   "declared": 103,
+   "exact": 30,
+   "reference": 26,
+   "bounded": 47
+  },
+  {
+   "project": "nodejs/node",
+   "ecosystem": "npm",
+   "revision": "f9c3fb7",
+   "declared": 0
+  },
+  {
+   "project": "strapi/strapi",
+   "ecosystem": "npm",
+   "revision": "58c1cf7",
+   "declared": 84,
+   "exact": 70,
+   "reference": 4,
+   "bounded": 10
+  },
+  {
+   "project": "grafana/grafana",
+   "ecosystem": "npm",
+   "revision": "d28dade",
+   "declared": 314,
+   "exact": 188,
+   "bounded": 110,
+   "reference": 16
+  },
+  {
+   "project": "n8n-io/n8n",
+   "ecosystem": "npm",
+   "revision": "51b3b10",
+   "declared": 24,
+   "bounded": 11,
+   "reference": 9,
+   "open": 1,
+   "exact": 3
+  },
+  {
+   "project": "excalidraw/excalidraw",
+   "ecosystem": "npm",
+   "revision": "597a2c8",
+   "declared": 49,
+   "exact": 47,
+   "reference": 1,
+   "bounded": 1
+  },
+  {
+   "project": "supabase/supabase",
+   "ecosystem": "npm",
+   "revision": "9140cc7",
+   "declared": 16,
+   "bounded": 6,
+   "reference": 8,
+   "exact": 2
+  }
+ ],
+ "summary": {
+  "python runtime": {
+   "n": 1451,
+   "projects": 18,
+   "exact": 0.157,
+   "bounded": 0.143,
+   "floor": 0.565,
+   "open": 0.134,
+   "reference": 0.0
+  },
+  "python dev/optional": {
+   "n": 920,
+   "projects": 16,
+   "exact": 0.131,
+   "bounded": 0.087,
+   "floor": 0.424,
+   "open": 0.357,
+   "reference": 0.002
+  },
+  "npm runtime": {
+   "n": 421,
+   "projects": 9,
+   "exact": 0.329,
+   "bounded": 0.626,
+   "floor": 0.0,
+   "open": 0.0,
+   "reference": 0.045
+  },
+  "npm dev/optional": {
+   "n": 1208,
+   "projects": 19,
+   "exact": 0.381,
+   "bounded": 0.535,
+   "floor": 0.0,
+   "open": 0.003,
+   "reference": 0.081
+  }
+ },
+ "per_project": {
+  "python": {
+   "projects_with_manifest": 18,
+   "median_exact_share": 0.017,
+   "projects_under_10pct_exact": 14,
+   "projects_over_90pct_exact": 1
+  },
+  "npm": {
+   "projects_with_manifest": 19,
+   "median_exact_share": 0.125,
+   "projects_under_10pct_exact": 7,
+   "projects_over_90pct_exact": 3
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "scikit-learn/scikit-learn",
+   "version": "6e8a62e"
+  },
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "sbominv",
+     "version": "0.1.0"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "numpy",
+   "purl": "pkg:pypi/numpy",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.26.3"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "scipy",
+   "purl": "pkg:pypi/scipy",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.12.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "joblib",
+   "purl": "pkg:pypi/joblib",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.4.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "narwhals",
+   "purl": "pkg:pypi/narwhals",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.0.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "threadpoolctl",
+   "purl": "pkg:pypi/threadpoolctl",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.5.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pyproject.toml"
+    }
+   ]
+  }
+ ]
+}

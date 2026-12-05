@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="286" viewBox="0 0 820 286" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="820" height="286" fill="white"/>
+<text x="190" y="24" font-size="15" font-weight="bold" fill="#1a1a1a">How declared dependencies are pinned (mean over projects)</text>
+<rect x="190" y="38" width="12" height="12" rx="2" fill="#1F4E9C"/><text x="207" y="49" fill="#333">exact</text>
+<rect x="310" y="38" width="12" height="12" rx="2" fill="#5FA65A"/><text x="327" y="49" fill="#333">bounded</text>
+<rect x="430" y="38" width="12" height="12" rx="2" fill="#E3A800"/><text x="447" y="49" fill="#333">floor only</text>
+<rect x="550" y="38" width="12" height="12" rx="2" fill="#C8102E"/><text x="567" y="49" fill="#333">open</text>
+<text x="670" y="49" fill="#666">(git/URL refs not shown)</text>
+<text x="180" y="92" text-anchor="end" fill="#1a1a1a">python runtime (n=1451)</text>
+<rect x="190.0" y="78" width="92.2" height="30" fill="#1F4E9C"><title>python runtime: exact 15.7%</title></rect>
+<text x="236.1" y="97.0" text-anchor="middle" fill="white" font-size="11">16%</text>
+<rect x="284.2" y="78" width="83.8" height="30" fill="#5FA65A"><title>python runtime: bounded 14.3%</title></rect>
+<text x="326.1" y="97.0" text-anchor="middle" fill="white" font-size="11">14%</text>
+<rect x="370.0" y="78" width="337.0" height="30" fill="#E3A800"><title>python runtime: floor 56.5%</title></rect>
+<text x="538.5" y="97.0" text-anchor="middle" fill="white" font-size="11">56%</text>
+<rect x="709.0" y="78" width="78.4" height="30" fill="#C8102E"><title>python runtime: open 13.4%</title></rect>
+<text x="748.2" y="97.0" text-anchor="middle" fill="white" font-size="11">13%</text>
+<text x="180" y="138" text-anchor="end" fill="#1a1a1a">python dev/optional (n=920)</text>
+<rect x="190.0" y="124" width="76.6" height="30" fill="#1F4E9C"><title>python dev/optional: exact 13.1%</title></rect>
+<text x="228.3" y="143.0" text-anchor="middle" fill="white" font-size="11">13%</text>
+<rect x="268.6" y="124" width="50.2" height="30" fill="#5FA65A"><title>python dev/optional: bounded 8.7%</title></rect>
+<text x="293.7" y="143.0" text-anchor="middle" fill="white" font-size="11">9%</text>
+<rect x="320.8" y="124" width="252.4" height="30" fill="#E3A800"><title>python dev/optional: floor 42.4%</title></rect>
+<text x="447.0" y="143.0" text-anchor="middle" fill="white" font-size="11">42%</text>
+<rect x="575.2" y="124" width="212.2" height="30" fill="#C8102E"><title>python dev/optional: open 35.7%</title></rect>
+<text x="681.3" y="143.0" text-anchor="middle" fill="white" font-size="11">36%</text>
+<text x="180" y="184" text-anchor="end" fill="#1a1a1a">npm runtime (n=421)</text>
+<rect x="190.0" y="170" width="195.4" height="30" fill="#1F4E9C"><title>npm runtime: exact 32.9%</title></rect>
+<text x="287.7" y="189.0" text-anchor="middle" fill="white" font-size="11">33%</text>
+<rect x="387.4" y="170" width="373.6" height="30" fill="#5FA65A"><title>npm runtime: bounded 62.6%</title></rect>
+<text x="574.2" y="189.0" text-anchor="middle" fill="white" font-size="11">63%</text>
+<text x="180" y="230" text-anchor="end" fill="#1a1a1a">npm dev/optional (n=1208)</text>
+<rect x="190.0" y="216" width="226.6" height="30" fill="#1F4E9C"><title>npm dev/optional: exact 38.1%</title></rect>
+<text x="303.3" y="235.0" text-anchor="middle" fill="white" font-size="11">38%</text>
+<rect x="418.6" y="216" width="319.0" height="30" fill="#5FA65A"><title>npm dev/optional: bounded 53.5%</title></rect>
+<text x="578.1" y="235.0" text-anchor="middle" fill="white" font-size="11">54%</text>
+<rect x="739.6" y="216" width="0.0" height="30" fill="#C8102E"><title>npm dev/optional: open 0.3%</title></rect>
+</svg>

@@ -1,0 +1,1103 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "celery/celery",
+   "version": "e9239d3"
+  },
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "sbominv",
+     "version": "0.1.0"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "setuptools",
+   "purl": "pkg:pypi/setuptools",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "<82.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "constraints.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "billiard",
+   "purl": "pkg:pypi/billiard",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.3.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "kombu",
+   "purl": "pkg:pypi/kombu",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "vine",
+   "purl": "pkg:pypi/vine",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.1.0,<6.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "click",
+   "purl": "pkg:pypi/click",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=8.3.1,<9.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "click-didyoumean",
+   "purl": "pkg:pypi/click-didyoumean",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.3.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "click-repl",
+   "purl": "pkg:pypi/click-repl",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.4.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "click-plugins",
+   "purl": "pkg:pypi/click-plugins",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.1.1.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "python-dateutil",
+   "purl": "pkg:pypi/python-dateutil",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2.9.0.post0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tzlocal",
+   "purl": "pkg:pypi/tzlocal",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ""
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "open"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tzdata",
+   "purl": "pkg:pypi/tzdata",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=2026.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "vine",
+   "purl": "pkg:pypi/vine",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "dev.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "isort",
+   "purl": "pkg:pypi/isort@9.0.2",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==9.0.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "dev.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "sphinx-celery",
+   "purl": "pkg:pypi/sphinx-celery@2.1.3",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==2.1.3"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "docs.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "sphinx",
+   "purl": "pkg:pypi/sphinx",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=8.1.3"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "docs.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "sphinx-testing",
+   "purl": "pkg:pypi/sphinx-testing",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "~=1.0.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "bounded"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "docs.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "sphinx-click",
+   "purl": "pkg:pypi/sphinx-click@6.2.0",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==6.2.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "docs.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "setuptools",
+   "purl": "pkg:pypi/setuptools",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=40.8.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "wheel",
+   "purl": "pkg:pypi/wheel",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=0.48.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "flake8",
+   "purl": "pkg:pypi/flake8@7.4.1",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==7.4.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "flake8-docstrings",
+   "purl": "pkg:pypi/flake8-docstrings",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pydocstyle",
+   "purl": "pkg:pypi/pydocstyle@6.3.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==6.3.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tox",
+   "purl": "pkg:pypi/tox@4.65.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==4.65.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "sphinx2rst",
+   "purl": "pkg:pypi/sphinx2rst",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "bumpversion",
+   "purl": "pkg:pypi/bumpversion@0.6.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==0.6.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pyperclip",
+   "purl": "pkg:pypi/pyperclip@1.11.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==1.11.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "runtime"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "pkgutils.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-cov",
+   "purl": "pkg:pypi/pytest-cov@7.1.0",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==7.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-ci-base.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-github-actions-annotate-failures",
+   "purl": "pkg:pypi/pytest-github-actions-annotate-failures@0.4.2",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==0.4.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-ci-base.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "couchbase",
+   "purl": "pkg:pypi/couchbase",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=3.0.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-ci-default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "fakeredis",
+   "purl": "pkg:pypi/fakeredis@2.41.0",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==2.41.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-ci-default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "kombu",
+   "purl": "pkg:pypi/kombu",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.7.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-ci-default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pycurl",
+   "purl": "pkg:pypi/pycurl",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=7.48.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-ci-default.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-rerunfailures",
+   "purl": "pkg:pypi/pytest-rerunfailures@16.7",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==16.7"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-integration.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "kombu",
+   "purl": "pkg:pypi/kombu",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=5.6.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test-integration.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest",
+   "purl": "pkg:pypi/pytest@9.1.1",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==9.1.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-celery",
+   "purl": "pkg:pypi/pytest-celery",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.3.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-subtests",
+   "purl": "pkg:pypi/pytest-subtests@0.15.0",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==0.15.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-timeout",
+   "purl": "pkg:pypi/pytest-timeout@2.4.0",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==2.4.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-click",
+   "purl": "pkg:pypi/pytest-click@1.1.0",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==1.1.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pytest-order",
+   "purl": "pkg:pypi/pytest-order@1.5.0",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==1.5.0"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "freezegun",
+   "purl": "pkg:pypi/freezegun@1.5.5",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==1.5.5"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "boto3",
+   "purl": "pkg:pypi/boto3",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=1.43.113"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "moto",
+   "purl": "pkg:pypi/moto@5.2.3",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==5.2.3"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "mypy",
+   "purl": "pkg:pypi/mypy@2.4.1",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": "==2.4.1"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "exact"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pre-commit",
+   "purl": "pkg:pypi/pre-commit",
+   "scope": "optional",
+   "properties": [
+    {
+     "name": "sbominv:declared-spec",
+     "value": ">=4.6.2"
+    },
+    {
+     "name": "sbominv:pinning",
+     "value": "floor"
+    },
+    {
+     "name": "sbominv:declared-scope",
+     "value": "dev"
+    },
+    {
+     "name": "sbominv:manifest",
+     "value": "test.txt"
+    }
+   ]
+  }
+ ]
+}
