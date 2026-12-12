@@ -1,5 +1,7 @@
 # SBOM Dependency Inventory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128672.svg)](https://doi.org/10.5281/zenodo.25128672)
+
 **A software bill of materials (SBOM) should say which version of every dependency a project ships. How much of
 that can be read from a project's manifest alone, before anything is installed?**
 
