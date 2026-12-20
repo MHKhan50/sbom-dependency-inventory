@@ -81,3 +81,9 @@ PYTHONPATH=src python3 -m sbominv.cli study --fetch --targets data/targets.txt -
 ## Licence and citation
 MIT. See `CITATION.cff`. The studied projects keep their own licences; only dependency names and specifiers are
 recorded.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
