@@ -6,6 +6,7 @@ floor      a lower limit only (>=1.2)
 open       no constraint at all ("", *, latest, x)
 reference  a git/URL/path/workspace reference (no registry version)
 """
+
 from __future__ import annotations
 
 import re
@@ -36,11 +37,11 @@ def classify(ecosystem: str, spec: str) -> str:
     if len(parts) == 1 and re.fullmatch(r"===?[^*]+", parts[0]):
         return "exact"
     if s.startswith(("^", "~")) and not s.startswith("~="):
-        return "bounded"                                     # Poetry caret / tilde
+        return "bounded"  # Poetry caret / tilde
     if any(p.startswith(("~=", "<", "<=")) or (p.startswith("==") and p.endswith("*")) for p in parts):
         return "bounded"
     if re.fullmatch(r"\d+(\.\d+)*", s):
-        return "bounded"                                     # bare Poetry version = caret
+        return "bounded"  # bare Poetry version = caret
     if any(p.startswith((">", ">=")) for p in parts):
         return "floor"
     return "open"

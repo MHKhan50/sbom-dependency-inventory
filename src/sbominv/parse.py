@@ -4,6 +4,7 @@ Python: pyproject.toml (PEP 621 dependencies and optional-dependencies, PEP 735 
 tables), setup.cfg (install_requires, extras_require) and requirements*.txt. npm: package.json
 (dependencies, devDependencies, peerDependencies, optionalDependencies).
 """
+
 from __future__ import annotations
 
 import configparser
@@ -11,21 +12,21 @@ import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, List
+from typing import List
 
 try:
     import tomllib
-except ModuleNotFoundError:          # Python < 3.11
-    import tomli as tomllib          # type: ignore
+except ModuleNotFoundError:  # Python < 3.11
+    import tomli as tomllib  # type: ignore
 
 
 @dataclass(frozen=True)
 class Dep:
-    ecosystem: str     # pypi | npm
+    ecosystem: str  # pypi | npm
     name: str
-    spec: str          # version specifier as written ("" if none)
-    scope: str         # runtime | optional | dev | peer
-    source: str        # manifest file it came from
+    spec: str  # version specifier as written ("" if none)
+    scope: str  # runtime | optional | dev | peer
+    source: str  # manifest file it came from
 
 
 _REQ = re.compile(r"^\s*([A-Za-z0-9][A-Za-z0-9._-]*)\s*(\[[^\]]*\])?\s*(.*)$")
@@ -36,7 +37,7 @@ def _pep508(line: str, scope: str, source: str) -> List[Dep]:
     if not line or line.startswith(("-", "git+", "http:", "https:", "file:", ".")):
         return []
     req = line.split(";", 1)[0].strip()
-    if " @ " in req:                                   # direct reference: name @ url
+    if " @ " in req:  # direct reference: name @ url
         return [Dep("pypi", req.split(" @ ")[0].strip().lower(), "@url", scope, source)]
     m = _REQ.match(req)
     if not m:
@@ -109,8 +110,12 @@ def from_requirements(path: Path) -> List[Dep]:
 def from_package_json(path: Path) -> List[Dep]:
     d = json.loads(path.read_text(encoding="utf-8"))
     out: List[Dep] = []
-    for key, scope in (("dependencies", "runtime"), ("devDependencies", "dev"), ("peerDependencies", "peer"),
-                       ("optionalDependencies", "optional")):
+    for key, scope in (
+        ("dependencies", "runtime"),
+        ("devDependencies", "dev"),
+        ("peerDependencies", "peer"),
+        ("optionalDependencies", "optional"),
+    ):
         for name, spec in (d.get(key) or {}).items():
             out.append(Dep("npm", name, str(spec).strip(), scope, path.name))
     return out

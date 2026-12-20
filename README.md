@@ -1,5 +1,7 @@
 # SBOM Dependency Inventory
 
+[![CI](https://github.com/MHKhan50/sbom-dependency-inventory/actions/workflows/ci.yml/badge.svg)](https://github.com/MHKhan50/sbom-dependency-inventory/actions/workflows/ci.yml)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128672.svg)](https://doi.org/10.5281/zenodo.25128672)
 
 **A software bill of materials (SBOM) should say which version of every dependency a project ships. How much of
@@ -81,6 +83,18 @@ PYTHONPATH=src python3 -m sbominv.cli study --fetch --targets data/targets.txt -
 ## Licence and citation
 MIT. See `CITATION.cff`. The studied projects keep their own licences; only dependency names and specifiers are
 recorded.
+
+## Development
+
+```bash
+make install   # dependencies
+make test      # unit tests
+make lint      # ruff lint and format check
+make run       # sbominv --help
+make docker    # build the image and run the CLI
+```
+
+Every push runs lint and tests on Python 3.10 and 3.12 (GitHub Actions).
 
 ## Authors
 

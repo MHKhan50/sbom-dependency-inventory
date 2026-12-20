@@ -1,4 +1,5 @@
 """A minimal CycloneDX 1.5 JSON document for declared (not resolved) dependencies."""
+
 from __future__ import annotations
 
 import json
@@ -25,17 +26,30 @@ def document(project: str, revision: str, deps: List[Dep]) -> Dict:
         if key in seen:
             continue
         seen.add(key)
-        comps.append({
-            "type": "library", "name": d.name, "purl": purl(d),
-            "scope": "required" if d.scope == "runtime" else "optional",
-            "properties": [{"name": "sbominv:declared-spec", "value": d.spec},
-                           {"name": "sbominv:pinning", "value": classify(d.ecosystem, d.spec)},
-                           {"name": "sbominv:declared-scope", "value": d.scope},
-                           {"name": "sbominv:manifest", "value": d.source}]})
-    return {"bomFormat": "CycloneDX", "specVersion": "1.5", "version": 1,
-            "metadata": {"component": {"type": "application", "name": project, "version": revision},
-                         "tools": {"components": [{"type": "application", "name": "sbominv", "version": __version__}]}},
-            "components": comps}
+        comps.append(
+            {
+                "type": "library",
+                "name": d.name,
+                "purl": purl(d),
+                "scope": "required" if d.scope == "runtime" else "optional",
+                "properties": [
+                    {"name": "sbominv:declared-spec", "value": d.spec},
+                    {"name": "sbominv:pinning", "value": classify(d.ecosystem, d.spec)},
+                    {"name": "sbominv:declared-scope", "value": d.scope},
+                    {"name": "sbominv:manifest", "value": d.source},
+                ],
+            }
+        )
+    return {
+        "bomFormat": "CycloneDX",
+        "specVersion": "1.5",
+        "version": 1,
+        "metadata": {
+            "component": {"type": "application", "name": project, "version": revision},
+            "tools": {"components": [{"type": "application", "name": "sbominv", "version": __version__}]},
+        },
+        "components": comps,
+    }
 
 
 def dumps(doc: Dict) -> str:
